@@ -24,5 +24,4 @@
 
 ## 交流群
 
-- [TG](https://t.me/+RUQ13zYKdwM4MDE9)
 - QQ群：225364948
